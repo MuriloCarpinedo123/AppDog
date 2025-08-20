@@ -10,10 +10,37 @@ export default function DogScreen() {
                 style={StyleSheet.image}
                 resizeMode="contain"
             />
+
+            <Text style={style.title}>Ótimo dia!</Text>
+            <Text style={symbolicateStackTrace.subtitulo}>Como deseja acessar?</Text>
+
+
+            <TouchableOpacity
+            style={style.botao}
+            onPress={() => navigation.navigate('LogScreen')}
+            >
+            <Text style={style.textobotao}>Como deseja acessar?</Text>
+            </TouchableOpacity>
         </View>
         
-    )
+    );
 
 
 }
+
+const styles =StyleSheet.create({
+    
+
+
+
+
+
+
+
+}
+
+
+
+
+)
 

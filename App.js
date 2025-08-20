@@ -1,8 +1,8 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import {  NavigationContainer } from '@react-navigation/native';
-import DogScreen from './src/screen/DogScreen';
-import LogScreen from './src/screen/LogScreen';
+import DogScreen from '../src/screen/DogScreen';
+import LogScreen from '../src/screen/LogScreen';
 import { createStackNavigator } from '@react-navigation/stack';
 
 const Stack = createStackNavigator();
